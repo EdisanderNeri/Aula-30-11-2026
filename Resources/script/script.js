@@ -1,4 +1,4 @@
-async function SendForm(data) {
+async function create(data) {
     const RESPOSNSE = await fetch("http://localhost:3000/usuarios",
 
     {

@@ -11,6 +11,13 @@
       "nome": "Maria",
       "email": "maria@email.com",
       "senha": "Maria30"
+    },
+    {
+      "id": "eS4VHeI0Jzs",
+      "nome": "Edisander Neri Machado da Silva",
+      "email": "edisander.silva@aluno.senai.br",
+      "senha": "123456"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
