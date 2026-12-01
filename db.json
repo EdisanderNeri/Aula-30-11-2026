@@ -23,6 +23,48 @@
       "nome": "",
       "email": "edisander.silva@aluno.senai.br",
       "senha": "favagg"
+    },
+    {
+      "id": "cCZo1L4C9lI",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "ITJJ4gAy7gM",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "ysSoSyEVKPw",
+      "nome": "edisander.silva",
+      "email": "edisander.silva@aluno.senai.br",
+      "senha": "12345678"
+    },
+    {
+      "id": "JTHkZIlKfBw",
+      "nome": "edisander.silva",
+      "email": "Edisander@gmail.com",
+      "senha": "12345678"
+    },
+    {
+      "id": "ZjRi2yflDfc",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "wvO003joCJ4",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "-Yq2R_BWckg",
+      "nome": "",
+      "email": "",
+      "senha": ""
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
