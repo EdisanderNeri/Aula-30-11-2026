@@ -17,6 +17,12 @@
       "nome": "Edisander Neri Machado da Silva",
       "email": "edisander.silva@aluno.senai.br",
       "senha": "123456"
+    },
+    {
+      "id": "oTJqltRhV70",
+      "nome": "",
+      "email": "edisander.silva@aluno.senai.br",
+      "senha": "favagg"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

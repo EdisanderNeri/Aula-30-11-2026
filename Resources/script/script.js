@@ -1,3 +1,6 @@
+import { Validacao } from "./validacao";
+
+
 async function create(data) {
     const RESPOSNSE = await fetch("http://localhost:3000/usuarios",
 
@@ -16,16 +19,31 @@ async function create(data) {
 let form = document.querySelector("form")
 
 form.addEventListener("submit", async (e) => {
-    e.preventDefault
+    e.preventDefault()
     
     let dados = new FormData (form)
+    
     let sendData = {
         id: crypto.randomUUID(),
         nome: dados.get("nome"),
         email: dados.get("email"),
         senha: dados.get("senha")
     }
+    let validacao = new Validacao(sendData)
+    if (validacao.validar()) {
+        alert ("validado com sucesso ")
+
+
     if (await create(sendData)){
         console.log ("dados enviados com sucesso")
     }
+     
+   
+    }
+    else {
+        alert ("erro!")
+    }
 })
+
+
+
