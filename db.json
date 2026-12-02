@@ -65,6 +65,18 @@
       "nome": "",
       "email": "",
       "senha": ""
+    },
+    {
+      "id": "ARQ77wva-eo",
+      "nome": "Edisander 09",
+      "email": "edisander.silva.sejusp@gmail.com",
+      "senha": "12345678"
+    },
+    {
+      "id": "hx2F_H-41LQ",
+      "nome": "ㅤㅤㅤㅤㅤ",
+      "email": "ㅤㅤㅤㅤㅤ@gmail.com",
+      "senha": "ㅤㅤㅤㅤㅤ"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
